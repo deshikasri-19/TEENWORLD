@@ -2,6 +2,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { categories, articles } from "@/data/content";
 
+export function generateStaticParams() {
+  return categories.map((c) => ({ slug: c.slug }));
+}
 export default async function CategoryPage({
   params,
 }: {
