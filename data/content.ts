@@ -1,0 +1,77 @@
+import { Landmark, Brain, Cpu, FlaskConical, Globe, Briefcase, Rocket } from "lucide-react";
+
+export const categories = [
+  { slug: "finance", name: "Finance", desc: "Money, saving, investing", icon: Landmark, color: "text-emerald-600 bg-emerald-50" },
+  { slug: "psychology", name: "Psychology", desc: "Mind and mental wellness", icon: Brain, color: "text-purple-600 bg-purple-50" },
+  { slug: "technology", name: "Technology & AI", desc: "How modern tech works", icon: Cpu, color: "text-blue-600 bg-blue-50" },
+  { slug: "science", name: "Science & Medicine", desc: "Discoveries and health", icon: FlaskConical, color: "text-rose-600 bg-rose-50" },
+  { slug: "current-affairs", name: "Current Affairs", desc: "What is happening in the world", icon: Globe, color: "text-amber-600 bg-amber-50" },
+  { slug: "life-skills", name: "Life Skills & Career", desc: "Skills for your future", icon: Briefcase, color: "text-cyan-600 bg-cyan-50" },
+  { slug: "entrepreneurship", name: "Entrepreneurship", desc: "Ideas, startups, business", icon: Rocket, color: "text-orange-600 bg-orange-50" },
+];
+
+export const articles = [
+  {
+    category: "finance",
+    title: "What is compound interest?",
+    intro: "Compound interest means you earn interest on your interest.",
+    explanation: "If you save 1000 rupees at 10% a year, you get 100 in year one. In year two you earn 10% on 1100, not on 1000. The growth speeds up over time.",
+    example: "Saving 1000 rupees at 10% for 30 years grows to about 17,400 rupees, without adding anything.",
+    keywords: ["interest", "principal", "returns"],
+    fact: "Starting early matters more than saving a big amount later.",
+  },
+  {
+    category: "psychology",
+    title: "Why do we procrastinate?",
+    intro: "Procrastination is delaying a task even when you know it hurts you.",
+    explanation: "Your brain prefers quick comfort over future reward. A task that feels boring or scary makes you avoid it to feel better now.",
+    example: "You open your book, feel stressed, and check your phone instead.",
+    keywords: ["habit", "motivation", "emotion"],
+    fact: "Studies show procrastination is more about managing feelings than managing time.",
+  },
+  {
+    category: "technology",
+    title: "What is a neural network?",
+    intro: "A neural network is a computer program loosely inspired by the brain.",
+    explanation: "It has layers of small units that pass numbers to each other. By seeing many examples, it adjusts itself to give better answers.",
+    example: "A phone app that recognizes cats in photos learned from thousands of cat pictures.",
+    keywords: ["AI", "training", "data"],
+    fact: "Modern chatbots are built using very large neural networks.",
+  },
+  {
+    category: "science",
+    title: "How do vaccines work?",
+    intro: "A vaccine trains your body to fight a germ before you meet it.",
+    explanation: "It shows your immune system a harmless piece or weak form of the germ. Your body remembers it and reacts fast next time.",
+    example: "After a measles vaccine, your body can stop the real virus quickly.",
+    keywords: ["immune system", "antibody", "virus"],
+    fact: "Vaccines have helped wipe out smallpox from the world.",
+  },
+  {
+    category: "current-affairs",
+    title: "What is inflation?",
+    intro: "Inflation is when prices rise over time, so money buys less.",
+    explanation: "If many people want things but supply is limited, prices go up. Governments and central banks try to keep inflation low and steady.",
+    example: "A snack that cost 10 rupees five years ago may cost 15 rupees now.",
+    keywords: ["prices", "RBI", "economy"],
+    fact: "Some inflation is normal. Very high inflation hurts savings.",
+  },
+  {
+    category: "life-skills",
+    title: "How to write a good resume",
+    intro: "A resume is a one-page summary of who you are and what you can do.",
+    explanation: "Keep it short. List your skills, projects and education. Use clear points that show results, not just duties.",
+    example: "Instead of 'made a website', write 'built a website used by 50 students'.",
+    keywords: ["resume", "skills", "projects"],
+    fact: "Recruiters often spend only a few seconds on the first look.",
+  },
+  {
+    category: "entrepreneurship",
+    title: "What is a startup?",
+    intro: "A startup is a new company built to solve a problem and grow fast.",
+    explanation: "Founders find a real problem, build a simple first version, and learn from users. Then they improve it step by step.",
+    example: "A food delivery app started by solving 'I am hungry and cannot cook'.",
+    keywords: ["problem", "MVP", "customers"],
+    fact: "An MVP is the simplest version of a product that still works. TeenWorld is yours.",
+  },
+];
